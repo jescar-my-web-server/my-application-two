@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Karibu kwenye Website Yangu 🚀</h1>
+
+    <p>Hii ni web page ya kwanza niliyotengeneza kwa Notepad</p>
+
+    <button onclick="changeText()">Bonyeza Hapa</button>
+
+    <p id="demo"></p>
+
+    <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML =
+            "Umebonyeza button! 🎉 Website inafanya kazi!";
+        }
+    </script>
+
+</body>
+</html>
